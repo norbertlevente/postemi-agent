@@ -12,6 +12,14 @@ This plugin ships the main `postemi` skill. The writing skill
 plugin for writing and `claude plugin install postemi-growth@postemi-agent`
 for growth.
 
+## Try it
+
+- "Schedule this photo to Instagram and Facebook for 9 tomorrow."
+- "What is on my calendar next week?"
+- "Move Friday's LinkedIn post to Monday morning."
+- "I have a video on my laptop, post it to TikTok and Reels."
+- "Why did yesterday's post fail? Try it again."
+
 ## Install
 
 ```sh
