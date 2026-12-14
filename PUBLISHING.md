@@ -102,7 +102,7 @@ Steps:
 5. Optional: a separate Postemi MCP connector with the same URL as
    `.mcp.json`. The directory pairs a bundle and a connector by URL. Use a
    Postemi reviewer account (for example `reviewer@postemi.com`, with
-   Facebook, Instagram and YouTube connected).
+   Facebook and Instagram connected).
 6. Click Submit (owner only).
 
 If the MCP URL changes, change it in `.mcp.json` only, before the first

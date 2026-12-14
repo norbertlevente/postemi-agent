@@ -62,7 +62,7 @@ Network fit:
   turn it into a thread (one point per entry). Check the account's limit.
 - An X template on LinkedIn: add the context and a story; the hook must sit
   in the first two or three lines.
-- For Instagram, TikTok and YouTube the template becomes the caption; the
+- For Instagram and TikTok the template becomes the caption; the
   picture or video still carries the post.
 - Remove any link from text going to X (Postemi strips links from X posts).
 

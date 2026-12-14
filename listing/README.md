@@ -9,7 +9,7 @@ covers, screenshots and a demo video. Black and white, like the brand.
   (`com.postemi/postemi`, [`../server.json`](../server.json)) and how to publish it
 
 Quick facts: https://postemi.com, MCP server `https://mcp.postemi.com/mcp`
-(Streamable HTTP, OAuth in the browser), 37 platforms and apps, 7-day free
+(Streamable HTTP, OAuth in the browser), 36 platforms and apps, 7-day free
 trial, plans from 19 a month, norbert@postemi.com.
 
 Every URL below is a raw GitHub URL that works once this folder is on `main`.

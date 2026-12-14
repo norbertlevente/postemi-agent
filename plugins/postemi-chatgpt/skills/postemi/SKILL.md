@@ -1,6 +1,6 @@
 ---
 name: postemi
-description: Use Postemi to manage the user's connected social channels across 37 platforms and apps. Preview, schedule, publish, edit or cancel posts, open the content calendar, and read channel or post analytics.
+description: Use Postemi to manage the user's connected social channels across 36 platforms and apps. Preview, schedule, publish, edit or cancel posts, open the content calendar, and read channel or post analytics.
 ---
 
 # Postemi

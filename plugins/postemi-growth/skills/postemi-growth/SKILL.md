@@ -44,7 +44,7 @@ main network and at most one second one:
 | Ideas, tech, writing, building in public | X or Threads, then LinkedIn; Bluesky for tech crowds |
 | Visual products, food, fashion, beauty, travel, places | Instagram (Reels and carousels), then TikTok |
 | Local business (shop, cafe, salon, trades) | Facebook and Instagram |
-| Teaching with video | YouTube (Shorts too) and TikTok |
+| Teaching with video | TikTok and Instagram Reels |
 | An existing community | Telegram, Discord or Slack, next to one public network |
 
 Postemi can send the same idea to several networks at once later (section 6),
@@ -125,7 +125,6 @@ Starting points, not laws. The best cadence is the one the user can keep.
 | TikTok | Up to 1 or 2 a day. | Postemi allows about 15 posts per account in 24 hours. |
 | Threads, Bluesky, Mastodon | 1 to 3 a day. | Conversation matters more than volume. |
 | Facebook | 3 to 5 a week. | Local and community content. |
-| YouTube | 1 a week; Shorts more often. | Consistency of the day helps viewers. |
 | Blog channels | 1 to 4 a month. | The long versions of the best posts. |
 
 Timing: start with morning and early evening in the audience's own timezone

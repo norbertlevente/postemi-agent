@@ -2,7 +2,7 @@
 
 Every channel Postemi supports, and every field its `--settings` payload accepts.
 
-**Postemi offers 37 platforms and apps** (the table in SKILL.md). The channels
+**Postemi offers 36 platforms and apps** (the table in SKILL.md). The channels
 below have their settings written out. For any other offered channel (the newer
 BETA ones such as Hashnode, Lemmy, Nostr or the newsletters), read its fields
 with `integrations:settings <id>` before you build a payload. Postemi's server
@@ -21,7 +21,6 @@ VK, Farcaster and others): never build a settings payload for one.
 | Telegram | `telegram` | **no** | Publishing verified |
 | Discord | `discord` | yes, `channel` required | Publishing verified |
 | Slack | `slack` | yes, `channel` required | Publishing verified |
-| YouTube | `youtube` | yes | Publishing verified |
 | TikTok | `tiktok` | yes | Publishing verified |
 | Pinterest | `pinterest` | yes, `board` required | Coming soon: cannot be connected until Pinterest approves Postemi's app |
 | Mastodon (mastodon.social) | `mastodon` | **no** | BETA |
@@ -76,13 +75,12 @@ postemi posts:create --json post.json
   "shortLink": false,
   "tags": [],
   "posts": [{
-    "integration": { "id": "<youtube-integration-id>" },
-    "value": [{ "content": "Video description", "image": [{ "id": "…", "path": "https://…" }] }],
+    "integration": { "id": "<tiktok-integration-id>" },
+    "value": [{ "content": "Video caption", "image": [{ "id": "…", "path": "https://…" }] }],
     "settings": {
-      "__type": "youtube",
-      "title": "Video title",
-      "type": "public",
-      "tags": [{ "value": "tech", "label": "Tech" }]
+      "__type": "tiktok",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "content_posting_method": "DIRECT_POST"
     }
   }]
 }
@@ -199,41 +197,6 @@ postemi posts:create -c "Post text" -s "2026-12-31T12:00:00Z" -i "$THREADS_ID"
 ## Bluesky — `bluesky`
 
 **No settings.** Same as Threads.
-
----
-
-## YouTube — `youtube`
-
-| Field | Required | Values |
-|---|---|---|
-| `title` | **yes** | 2–100 characters |
-| `type` | **yes** | `public`, `private`, `unlisted` |
-| `selfDeclaredMadeForKids` | no | `yes`, `no` |
-| `thumbnail` | no | A media object from `postemi upload` |
-| `tags` | no | array of `{ value, label }` |
-
-The post's `-c` content becomes the **video description**. `title` is separate
-and is the video's title.
-
-**The tag budget is 500 characters in total across every tag**, not per tag.
-A tag containing whitespace costs two extra characters against that budget,
-because YouTube wraps it in quotes. Over the budget is a `400` naming the
-limit.
-
-There is **no `playlistId` field** and no way to add a video to a playlist
-through the API. Earlier documentation claimed otherwise.
-
-```bash
-VIDEO=$(postemi upload video.mp4 | jq -r '.path')
-postemi posts:create \
-  -c "Full video description…" \
-  -s "2026-12-31T12:00:00Z" \
-  --settings '{"title":"How to build a CLI","type":"public","selfDeclaredMadeForKids":"no","tags":[{"value":"tech","label":"Tech"},{"value":"tutorial","label":"Tutorial"}]}' \
-  -m "$VIDEO" \
-  -i "$YT_ID"
-```
-
-Only MP4 uploads. See [SUPPORTED_FILE_TYPES.md](./SUPPORTED_FILE_TYPES.md).
 
 ---
 
@@ -536,7 +499,6 @@ postemi integrations:list
 
 X_ID=$(postemi integrations:list  | jq -r '.[] | select(.identifier=="x")        | .id')
 IG_ID=$(postemi integrations:list | jq -r '.[] | select(.identifier=="instagram")| .id')
-YT_ID=$(postemi integrations:list | jq -r '.[] | select(.identifier=="youtube")  | .id')
 ```
 
 `identifier` is the provider; `__type` in JSON mode is the same string.

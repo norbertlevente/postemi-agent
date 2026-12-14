@@ -1,6 +1,6 @@
 ---
 name: postemi
-description: Write, preview, schedule, change, list and cancel social media posts, and read their analytics, with Postemi's MCP tools (37 platforms and apps, including Facebook, Instagram, X, LinkedIn, TikTok, YouTube, Threads, Bluesky, Pinterest and Mastodon). Use for anything about posting, scheduling, a content calendar, or announcing a release or a feature on social media.
+description: Write, preview, schedule, change, list and cancel social media posts, and read their analytics, with Postemi's MCP tools (36 platforms and apps, including Facebook, Instagram, X, LinkedIn, TikTok, Threads, Bluesky, Pinterest and Mastodon). Use for anything about posting, scheduling, a content calendar, or announcing a release or a feature on social media.
 ---
 
 # Postemi

@@ -2,8 +2,8 @@
 
 One source for every directory, marketplace and MCP listing. Copy the block
 that fits the field. Facts checked on 2026-10-29 against postemi.com and the
-app. When the platform count changes, update every "37" in this file (the
-count is the networks that connect today, as postemi.com states it).
+app. When the platform count changes, update every "36" in this file (the
+count is the networks that connect through the MCP server and the CLI today).
 
 Images and video: see [README.md](./README.md).
 
@@ -13,37 +13,37 @@ Postemi
 
 ## Tagline (max 60)
 
-Social media scheduler for 37 platforms and apps
+Social media scheduler for 36 platforms and apps
 
 Alternatives:
 
-- Write once. Post to 37 platforms and apps.
+- Write once. Post to 36 platforms and apps.
 - Schedule posts everywhere, or let your AI agent do it
 - The social media scheduler your AI agent can use
 
 ## One-liner (max 100)
 
-Write once and schedule posts to 37 platforms and apps from one calendar, or let your AI agent post.
+Write once and schedule posts to 36 platforms and apps from one calendar, or let your AI agent post.
 
 ## Short description
 
 ### 160 characters
 
-Postemi is a social media scheduler. Write a post once, pick your channels and schedule it to 37 platforms and apps. Your AI agent can post for you over MCP.
+Postemi is a social media scheduler. Write a post once, pick your channels and schedule it to 36 platforms and apps. Your AI agent can post for you over MCP.
 
 ### 250 characters
 
-Postemi is a social media scheduler for 37 platforms and apps. Write a post once, adjust it per network, preview it and schedule it in a visual calendar. Claude, ChatGPT, Cursor or any MCP client can write and schedule posts for you.
+Postemi is a social media scheduler for 36 platforms and apps. Write a post once, adjust it per network, preview it and schedule it in a visual calendar. Claude, ChatGPT, Cursor or any MCP client can write and schedule posts for you.
 
 ### 300 characters
 
-Postemi is a social media scheduler for 37 platforms and apps, from Instagram, TikTok and LinkedIn to Bluesky and newsletters. Write once, tune each network, preview, then schedule in a visual calendar. Claude, ChatGPT and Cursor can post for you through the MCP server. 7-day free trial.
+Postemi is a social media scheduler for 36 platforms and apps, from Instagram, TikTok and LinkedIn to Bluesky and newsletters. Write once, tune each network, preview, then schedule in a visual calendar. Claude, ChatGPT and Cursor can post for you through the MCP server. 7-day free trial.
 
 ## Long description
 
 ### About 150 words
 
-Postemi is a social media scheduler for people who post a lot and do not want to live inside five apps. Write a post once, pick the channels, and it goes out at the right time on Instagram, TikTok, Facebook, LinkedIn, X, YouTube, Threads, Bluesky, Pinterest and 28 more platforms and apps.
+Postemi is a social media scheduler for people who post a lot and do not want to live inside five apps. Write a post once, pick the channels, and it goes out at the right time on Instagram, TikTok, Facebook, LinkedIn, X, Threads, Bluesky, Pinterest and 28 more platforms and apps.
 
 Every network gets what it needs: its own text if you want it, threads on X, Threads and Bluesky, first comments on LinkedIn and Facebook, and its own options, such as reel or story on Instagram. A live preview shows each post before it goes out.
 
@@ -53,7 +53,7 @@ Your AI agent can do it too. Connect Claude, ChatGPT, Cursor or any MCP client t
 
 ### About 400 words
 
-Postemi is a social media scheduler. You write a post once, pick the channels, and Postemi publishes it at the right time on 37 platforms and apps: Instagram, TikTok, Facebook, LinkedIn, X, YouTube, Threads, Bluesky, Pinterest, Discord, Telegram, Slack, Mastodon, communities like Lemmy and Circle, blogs like WordPress, Ghost, Tumblr and Dev.to, team chats like Microsoft Teams and Google Chat, and newsletters like Mailchimp, Kit, MailerLite and Brevo.
+Postemi is a social media scheduler. You write a post once, pick the channels, and Postemi publishes it at the right time on 36 platforms and apps: Instagram, TikTok, Facebook, LinkedIn, X, Threads, Bluesky, Pinterest, Discord, Telegram, Slack, Mastodon, communities like Lemmy and Circle, blogs like WordPress, Ghost, Tumblr and Dev.to, team chats like Microsoft Teams and Google Chat, and newsletters like Mailchimp, Kit, MailerLite and Brevo.
 
 **One editor, every network.** Write the post once and keep it the same everywhere, or give a network its own text. Character counts for each network sit under the editor, and the preview shows how the post looks on each one. Add a thread on X, Threads and Bluesky, or a first comment on LinkedIn and Facebook. Each network keeps its own options: post, reel or story on Instagram, a board on Pinterest, and the settings each network asks for.
 
@@ -71,7 +71,7 @@ Postemi is a social media scheduler. You write a post once, pick the channels, a
 
 ## Key features
 
-- **37 platforms and apps:** Instagram, TikTok, Facebook, LinkedIn, X, YouTube, Threads, Bluesky, Pinterest, Discord, Telegram, Slack, Mastodon, Pixelfed, Tumblr, WordPress, Ghost, Dev.to, Google Chat, Microsoft Teams, Hashnode, Lemmy, Nostr, Dribbble, Twitch, Kick, Whop, Webflow, Shopify, Circle, listmonk, MailerLite, MailCheap, Mailchimp, Kit, Brevo and Buttondown
+- **36 platforms and apps:** Instagram, TikTok, Facebook, LinkedIn, X, Threads, Bluesky, Pinterest, Discord, Telegram, Slack, Mastodon, Pixelfed, Tumblr, WordPress, Ghost, Dev.to, Google Chat, Microsoft Teams, Hashnode, Lemmy, Nostr, Dribbble, Twitch, Kick, Whop, Webflow, Shopify, Circle, listmonk, MailerLite, MailCheap, Mailchimp, Kit, Brevo and Buttondown
 - **Write once:** one editor for every channel, or different text per channel
 - **Live previews** and character counts for each network
 - **Threads and first comments:** threads on X, Threads and Bluesky; comments on LinkedIn and Facebook
@@ -121,7 +121,7 @@ App stores and catalogs: Business (`BusinessApplication`), Productivity, Social 
 
 ## Use cases
 
-- **Creators:** write a post once and publish it to Instagram, TikTok, YouTube and Threads at the time your audience is online.
+- **Creators:** write a post once and publish it to Instagram, TikTok and Threads at the time your audience is online.
 - **Founders:** turn a launch, a changelog or a lesson into posts for LinkedIn, X and Bluesky, with a thread or a first comment.
 - **Small businesses:** plan a month of posts in an afternoon, and let the queue fill the free slots.
 - **Agencies and teams:** keep every client in its own workspace, with its own channels and teammates.
@@ -132,7 +132,7 @@ App stores and catalogs: Business (`BusinessApplication`), Productivity, Social 
 ## FAQ
 
 **Which networks does Postemi post to?**
-37 platforms and apps today, including Instagram, TikTok, Facebook, LinkedIn, X, YouTube, Threads, Bluesky, Pinterest, Discord, Telegram, Slack, Mastodon, WordPress and newsletters such as Mailchimp, Kit and Brevo. Google Business Profile and Snapchat are coming soon.
+36 platforms and apps today, including Instagram, TikTok, Facebook, LinkedIn, X, Threads, Bluesky, Pinterest, Discord, Telegram, Slack, Mastodon, WordPress and newsletters such as Mailchimp, Kit and Brevo. Google Business Profile and Snapchat are coming soon.
 
 **Can my AI agent post for me?**
 Yes. Add the MCP server https://mcp.postemi.com/mcp to Claude, ChatGPT, Cursor, VS Code or any MCP client and sign in in the browser. The agent shows you a preview and schedules the post once you confirm. MCP, the CLI and the REST API are part of the Pro, Creator and Team plans.

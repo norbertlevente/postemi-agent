@@ -51,21 +51,21 @@ cover the hosted contract and subscription restrictions.
 In **Review information → Review details**, enter the dedicated Team account's
 email and password in the private fields. Use https://postemi.com/app/login for
 the sign-in URL. Specify the exact workspace name and sign-in instructions.
-Select a workspace with a saved timezone and connected Facebook Page, Instagram
-and YouTube test channels. Keep a sample Instagram post in the workspace that
+Select a workspace with a saved timezone and connected Facebook Page and
+Instagram test channels. Keep a sample Instagram post in the workspace that
 was published through Postemi within the past 30 days. Confirm the account can
 sign in and complete all cases without access to a private inbox or another
 account.
 
-All eight cases are in `plugin.json`. Status is **Not run** for all eight.
+All seven cases are in `plugin.json`. Status is **Not run** for all seven.
 The public 1024 × 1024 PNG in the first prompt was verified and matches the
-listing kit's logo. Rehearse the five positive cases in one ChatGPT conversation
+listing kit's logo. Rehearse the four positive cases in one ChatGPT conversation
 on the review account. Run the three negative cases in fresh conversations and
 check that no Postemi tool is invoked.
 
 Record the signed-in ChatGPT workflow, keeping credentials off screen. Show
 the Facebook and Instagram preview with the imported image, then confirm the
-future schedule. Show the YouTube image validation, the Instagram analytics
+future schedule. Show the Instagram analytics
 requests, and the calendar with UTC and local times. Cancel the two scheduled
 posts and show the refreshed calendar. Show the calendar, composer and channel
 list in ChatGPT. The listing kit's web-app video is a separate asset.

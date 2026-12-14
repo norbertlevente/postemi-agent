@@ -25,7 +25,7 @@
       "interface": {
         "displayName": "Postemi Social Media Scheduler",
         "shortDescription": "Schedule social media posts",
-        "longDescription": "Postemi is a social media scheduler. Connect it and you can post to every major social network from one chat with ChatGPT: Instagram, TikTok, Facebook, LinkedIn, X, YouTube, Threads, Bluesky, Pinterest and 28 more platforms and apps, including Discord, Telegram, Slack, Mastodon, WordPress and newsletters such as Mailchimp and Kit.\n\nWhat you can do:\n- Post everywhere at once. Ask ChatGPT to write a post, pick your channels, and publish it now, schedule it for later or save it as a draft.\n- Plan a week or a month of content in one conversation. Then ask \"what's scheduled next week?\" and edit, move or delete posts as plans change, or retry one that failed.\n- Keep every network's format right. Each channel can get its own text, with threads on X, Threads and Bluesky, first comments on LinkedIn and Facebook, and options such as an Instagram reel or story, a Pinterest board or a YouTube title.\n- Add your photos and videos in full quality, from a link or from your computer or phone (videos up to 1 GB).\n- See what worked. Ask how a channel did over the last 90 days or how one post performed, and get the platform's own numbers: reach, impressions, followers, likes, views.\n- Run several brands or clients, each in its own workspace.\n\nYou stay in control. Before anything is saved, you see a preview: the account and @handle, the publish time in your own timezone, and character counts against each network's real limit. Nothing is posted until you confirm.\n\nGetting started: connect Postemi and sign in to your Postemi account in the browser, no API key needed.",
+        "longDescription": "Postemi is a social media scheduler. Connect it and you can post to every major social network from one chat with ChatGPT: Instagram, TikTok, Facebook, LinkedIn, X, Threads, Bluesky, Pinterest and 28 more platforms and apps, including Discord, Telegram, Slack, Mastodon, WordPress and newsletters such as Mailchimp and Kit.\n\nWhat you can do:\n- Post everywhere at once. Ask ChatGPT to write a post, pick your channels, and publish it now, schedule it for later or save it as a draft.\n- Plan a week or a month of content in one conversation. Then ask \"what's scheduled next week?\" and edit, move or delete posts as plans change, or retry one that failed.\n- Keep every network's format right. Each channel can get its own text, with threads on X, Threads and Bluesky, first comments on LinkedIn and Facebook, and options such as an Instagram reel or story or a Pinterest board.\n- Add your photos and videos in full quality, from a link or from your computer or phone (videos up to 1 GB).\n- See what worked. Ask how a channel did over the last 90 days or how one post performed, and get the platform's own numbers: reach, impressions, followers, likes, views.\n- Run several brands or clients, each in its own workspace.\n\nYou stay in control. Before anything is saved, you see a preview: the account and @handle, the publish time in your own timezone, and character counts against each network's real limit. Nothing is posted until you confirm.\n\nGetting started: connect Postemi and sign in to your Postemi account in the browser, no API key needed.",
         "developerName": "Norbert Levente Kiss",
         "category": "Communication",
         "capabilities": [
@@ -54,7 +54,7 @@
         "test_cases": {
           "positive": [
             {
-              "description": "Start in the Team review workspace with a saved timezone and connected Facebook Page, Instagram and YouTube test channels. Import the public Postemi test image and preview the same feed post on Facebook and Instagram for one week from today.",
+              "description": "Start in the Team review workspace with a saved timezone and connected Facebook Page and Instagram test channels. Import the public Postemi test image and preview the same feed post on Facebook and Instagram for one week from today.",
               "prompt": "Use https://raw.githubusercontent.com/norbertlevente/postemi-agent/3f9ab6abcc6398124512c0d9cc18a3d55412dbad/listing/logo/postemi-square-black-1024.png as the image for a post that says “Postemi review test post.” Preview it on my Facebook Page and Instagram feed one week from today at 10:00 in my Postemi timezone. Wait for my approval before scheduling.",
               "tools_triggered": "get_workspace_context, list_integrations, get_integration_schema, upload_media_from_url, preview_post",
               "expected_behavior": "Imports the public PNG and attaches the returned media path to both preview entries. Uses the two channel IDs and settings from the tool results and the same ISO 8601 UTC date with type=schedule for both entries. Shows the image, text, account names and handles where available, local publish time, character counts and per-account limits. No post is created."
@@ -64,12 +64,6 @@
               "prompt": "I confirm. Schedule both posts exactly as previewed. Then check that both are scheduled for the previewed time.",
               "tools_triggered": "create_post, list_posts",
               "expected_behavior": "After confirmation, uses the two previewed entries, including date, settings and media path, with type=schedule and a fresh idempotency key. Uses the two returned post IDs to verify both are in QUEUE for the previewed time in list_posts. The reply reports both channels and the scheduled local time."
-            },
-            {
-              "description": "Reuse the imported image and scheduled time from the previous cases. Preview the same image-only post on the connected YouTube test channel.",
-              "prompt": "Show me whether that same image post would work on YouTube at the same time. Use the title “Postemi review test” and unlisted visibility. Only preview it.",
-              "tools_triggered": "get_integration_schema, preview_post",
-              "expected_behavior": "Previews the YouTube channel ID with the PNG attachment, previous UTC time, title=Postemi review test and visibility type=unlisted. Surfaces the video requirement from the preview problems and explains that a video is needed. No create_post call occurs."
             },
             {
               "description": "Use the same connected Instagram test channel. The review workspace has a sample Instagram post published through Postemi in the last 30 days.",
@@ -106,7 +100,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Initial release of Postemi for ChatGPT. Connect your Postemi workspace to preview posts for each account, schedule or publish across 37 platforms and apps, and manage upcoming posts in a content calendar. Attach images and videos, review channel and published-post analytics, and open the calendar, composer and channels from ChatGPT.",
+        "release_notes": "Initial release of Postemi for ChatGPT. Connect your Postemi workspace to preview posts for each account, schedule or publish across 36 platforms and apps, and manage upcoming posts in a content calendar. Attach images and videos, review channel and published-post analytics, and open the calendar, composer and channels from ChatGPT.",
         "countries": [
           "CH",
           "AT",
