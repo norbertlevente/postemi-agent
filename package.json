@@ -1,6 +1,6 @@
 {
   "name": "postemi",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Postemi CLI - schedule and publish social media posts from the command line or from your AI agent: 36 platforms and apps, including Facebook, Instagram, X, LinkedIn, TikTok, Threads, Bluesky, Pinterest and Mastodon.",
   "main": "dist/index.js",
   "bin": {

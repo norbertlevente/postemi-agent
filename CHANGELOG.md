@@ -2,7 +2,7 @@
 
 All notable changes to the Postemi CLI (npm `postemi`) are listed here.
 
-## Unreleased
+## 1.2.1 (2026-12-14)
 
 - YouTube was removed from the docs, skills and examples.
 

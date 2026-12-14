@@ -68,7 +68,7 @@ pnpm run release:check               # builds, packs and dry-runs; publishes not
 npm publish --access public          # prepublishOnly rebuilds dist/
 ```
 
-Check: `npm view postemi version` (1.2.0, a few minutes after),
+Check: `npm view postemi version` (1.2.1, a few minutes after),
 `npm i -g postemi && postemi --help && postemi auth:status`.
 The tarball holds `dist/index.js` (starts with `#!/usr/bin/env node`),
 `dist/index.js.map`, `README.md`, `SKILL.md`, `reference/details.md`, `PROVIDER_SETTINGS.md`,
@@ -132,7 +132,7 @@ app. After approval, publish by hand.
 From the repository root (the path must be a folder):
 
 ```bash
-clawhub skill publish ./skills/postemi --slug postemi --version 1.2.0
+clawhub skill publish ./skills/postemi --slug postemi --version 1.2.1
 ```
 
 Check: the scan is CLEAN, `hermes skills install clawhub/postemi` works.
