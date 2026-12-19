@@ -1,5 +1,7 @@
 # Postemi: AI Social Media Scheduler (Claude plugin)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-norbertlevente-postemi-agent-87bf3f6a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-norbertlevente-postemi-agent-87bf3f6a)
+
 Connects Claude to Postemi (https://postemi.com) over MCP, so Claude can write,
 schedule and publish social media posts to 36 platforms and apps, including Facebook,
 Instagram, X, LinkedIn, TikTok, Threads, Bluesky, Pinterest and
